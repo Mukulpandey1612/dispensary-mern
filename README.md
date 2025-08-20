@@ -10,10 +10,14 @@ A full-stack MERN project for managing dispensary facilities, medicines, and hos
 
 ### Backend
 cd backend
+
 npm install
+
 npm start
 
 ### Frontend
 cd frontend
+
 npm install
+
 npm run dev
